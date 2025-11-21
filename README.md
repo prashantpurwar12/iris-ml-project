@@ -30,7 +30,7 @@ This project implements a classification pipeline to predict iris flower species
 
 1. Clone this repository:
 ```bash
-git clone https://github.com/YOUR_USERNAME/iris-ml-project.git
+git clone https://github.com/prashantpurwar12/iris-ml-project.git
 cd iris-ml-project
 ```
 
@@ -138,7 +138,7 @@ This project is open source and available under the MIT License.
 ## 👤 Author
 
 **Your Name**
-- GitHub: [@YOUR_USERNAME](https://github.com/YOUR_USERNAME)
+- GitHub: prashantpurwar12(https://github.com/prashantpurwar12)
 
 ## 🙏 Acknowledgments
 
